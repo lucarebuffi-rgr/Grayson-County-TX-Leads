@@ -1,9 +1,9 @@
 {
-  "fetched_at": "2026-12-16T17:55:58.152862Z",
+  "fetched_at": "2026-12-17T14:09:37.229869Z",
   "source": "Grayson County TX \u2013 PublicSearch",
   "date_range": {
-    "from": "12/09/2026",
-    "to": "12/16/2026"
+    "from": "12/10/2026",
+    "to": "12/17/2026"
   },
   "total": 3,
   "with_address": 3,
@@ -11,7 +11,7 @@
     {
       "doc_num": "2026-DEMO-0001",
       "doc_type": "LP",
-      "filed": "2026-12-09",
+      "filed": "2026-12-10",
       "cat": "pre_foreclosure",
       "cat_label": "Lis Pendens",
       "owner": "SMITH ROBERT",
@@ -37,7 +37,7 @@
     {
       "doc_num": "2026-DEMO-0010",
       "doc_type": "AH",
-      "filed": "2026-12-11",
+      "filed": "2026-12-12",
       "cat": "probate",
       "cat_label": "Affidavit of Heirship",
       "owner": "GARCIA CARLOS",
@@ -63,7 +63,7 @@
     {
       "doc_num": "2026-DEMO-0005",
       "doc_type": "ML",
-      "filed": "2026-12-13",
+      "filed": "2026-12-14",
       "cat": "lien",
       "cat_label": "Mechanics Lien",
       "owner": "BROWN MICHAEL",
