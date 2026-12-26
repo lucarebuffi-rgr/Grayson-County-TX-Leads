@@ -1,90 +1,38 @@
 {
-  "fetched_at": "2026-12-25T14:41:24.764089Z",
+  "fetched_at": "2026-12-26T14:11:24.459875Z",
   "source": "Grayson County TX \u2013 PublicSearch",
   "date_range": {
-    "from": "12/18/2026",
-    "to": "12/25/2026"
+    "from": "12/19/2026",
+    "to": "12/26/2026"
   },
-  "total": 3,
-  "with_address": 3,
+  "total": 1,
+  "with_address": 1,
   "records": [
     {
-      "doc_num": "2026-DEMO-0001",
-      "doc_type": "LP",
-      "filed": "2026-12-18",
-      "cat": "pre_foreclosure",
-      "cat_label": "Lis Pendens",
-      "owner": "SMITH ROBERT",
-      "grantee": "ROCKET MORTGAGE LLC",
+      "doc_num": "2026-32068",
+      "doc_type": "AJ",
+      "filed": "2026-12-22",
+      "cat": "judgment",
+      "cat_label": "Abstract of Judgment",
+      "owner": "GAILEY LEISA",
+      "grantee": "JPMORGAN CHASE BANK NA",
       "amount": null,
-      "legal": "DEMO RECORD",
-      "prop_address": "506 RED BARN DR",
-      "prop_city": "VAN ALSTYNE",
-      "prop_state": "TX",
-      "prop_zip": "",
-      "mail_address": "506 RED BARN DRIVE",
-      "mail_city": "VAN ALSTYNE",
-      "mail_state": "TX",
-      "mail_zip": "75495",
-      "clerk_url": "https://grayson.tx.publicsearch.us/results?department=RP&_docTypes=LP&searchType=quickSearch",
-      "flags": [
-        "Lis pendens",
-        "New this week"
-      ],
-      "score": 80,
-      "_demo": true
-    },
-    {
-      "doc_num": "2026-DEMO-0010",
-      "doc_type": "AH",
-      "filed": "2026-12-20",
-      "cat": "probate",
-      "cat_label": "Affidavit of Heirship",
-      "owner": "GARCIA CARLOS",
-      "grantee": "GARCIA MARIA",
-      "amount": null,
-      "legal": "DEMO RECORD",
-      "prop_address": "520 W CRAWFORD ST",
+      "legal": "N/A",
+      "prop_address": "405 W SEARS ST",
       "prop_city": "DENISON",
       "prop_state": "TX",
       "prop_zip": "",
-      "mail_address": "520 W CRAWFORD",
+      "mail_address": "405 W SEARS",
       "mail_city": "DENISON",
       "mail_state": "TX",
       "mail_zip": "75020",
-      "clerk_url": "https://grayson.tx.publicsearch.us/results?department=RP&_docTypes=AH&searchType=quickSearch",
+      "clerk_url": "https://grayson.tx.publicsearch.us/results?department=RP&_docTypes=AJ&recordedDateRange=20261219,20261226&searchType=quickSearch&keywordSearch=false&searchOcrText=false",
       "flags": [
-        "Probate / estate",
-        "New this week"
-      ],
-      "score": 70,
-      "_demo": true
-    },
-    {
-      "doc_num": "2026-DEMO-0005",
-      "doc_type": "ML",
-      "filed": "2026-12-22",
-      "cat": "lien",
-      "cat_label": "Mechanics Lien",
-      "owner": "BROWN MICHAEL",
-      "grantee": "LONE STAR CONTR",
-      "amount": 22000.0,
-      "legal": "DEMO RECORD",
-      "prop_address": "407 INDIAN CREEK RD",
-      "prop_city": "VAN ALSTYNE",
-      "prop_state": "TX",
-      "prop_zip": "75495",
-      "mail_address": "407 INDIAN CREEK RD",
-      "mail_city": "VAN ALSTYNE",
-      "mail_state": "TX",
-      "mail_zip": "75495",
-      "clerk_url": "https://grayson.tx.publicsearch.us/results?department=RP&_docTypes=ML&searchType=quickSearch",
-      "flags": [
-        "Mechanic lien",
+        "Judgment lien",
         "New this week"
       ],
       "score": 60,
-      "_demo": true
+      "_demo": false
     }
   ]
 }
